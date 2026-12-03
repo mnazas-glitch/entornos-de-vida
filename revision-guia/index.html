@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisión de la guía del entrevistador · Entornos de Vida</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--az:#0f3a5f;--az2:#1d5d91;--oro:#c9a227;--fondo:#f4f6f9;--tinta:#1b2430;--suave:#5b6675;--ok:#1f7a3f;--aj:#a86800;--no:#b3261e;--pos:#5b6675}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:17px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif}
+header{background:var(--az);color:#fff;padding:22px 20px}
+header .in,main{max-width:1180px;margin:0 auto}
+header h1{margin:0 0 6px;font-size:26px}
+header p{margin:0;color:#d6e2ee}
+main{padding:20px 20px 120px}
+.tarj{background:#fff;border-radius:12px;padding:18px 20px;margin:0 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.tarj h2{margin:0 0 8px;font-size:20px;color:var(--az)}
+.inst li{margin:3px 0}
+label.campo{display:block;font-weight:600;margin:10px 0 4px}
+input[type=text],textarea{width:100%;font:inherit;font-size:16px;padding:8px 10px;border:1px solid #c3ccd8;border-radius:8px;background:#fff}
+textarea{min-height:70px;resize:vertical}
+.resumen{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.chip{border-radius:20px;padding:4px 12px;font-size:14px;font-weight:600;background:#e8eef5}
+.chip.ok{background:#dff3e6;color:var(--ok)}.chip.aj{background:#fff0d6;color:var(--aj)}.chip.no{background:#fbe2e0;color:var(--no)}.chip.pe{background:#eceff3;color:var(--pos)}
+.item{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;border-left:6px solid #d5dbe3}
+.item.e-ok{border-left-color:var(--ok)}.item.e-aj{border-left-color:var(--aj)}.item.e-no{border-left-color:var(--no)}.item.e-pos{border-left-color:var(--pos)}
+.item.sinimg{grid-template-columns:1fr}
+.item h2 span{display:inline-block;background:var(--az);color:#fff;border-radius:50%;width:32px;height:32px;line-height:32px;text-align:center;margin-right:8px;font-size:16px}
+.texto{border:1px dashed transparent;border-radius:8px;padding:6px 8px;margin:0 -8px}
+.texto ol{margin:4px 0 0;padding-left:22px}.texto li{margin:3px 0}.texto p{margin:0}
+.texto .nota{color:var(--suave);font-size:15px;margin-top:8px;border-top:1px solid #e3e7ed;padding-top:6px}
+.texto[contenteditable=true]{border-color:var(--aj);background:#fffaf0;outline:none}
+.editado{display:inline-block;font-size:13px;color:var(--aj);font-weight:700;margin-left:8px}
+b.bt{background:#e8eef5;border:1px solid #c9d5e2;border-radius:5px;padding:0 6px;font-weight:600}
+.img img{width:100%;border:1px solid #d5dbe3;border-radius:8px;display:block}
+.dec{margin-top:12px;background:#f7f9fb;border-radius:10px;padding:10px 12px}
+.dec .t{font-weight:700;margin-bottom:4px}
+.dec label.op{display:flex;align-items:center;gap:8px;padding:4px 2px;cursor:pointer}
+.dec input[type=radio]{width:20px;height:20px;accent-color:var(--az2);flex:none}
+.btn{font:inherit;font-size:15px;border:1px solid #9fb0c4;background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer;color:var(--tinta)}
+.btn.pri{background:var(--az);border-color:var(--az);color:#fff;font-weight:700}
+.btn.oro{background:var(--oro);border-color:var(--oro);color:#132235;font-weight:700}
+.fila{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.barra{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #d5dbe3;box-shadow:0 -2px 10px rgba(0,0,0,.08);padding:10px 16px;z-index:5}
+.barra .in{max-width:1180px;margin:0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.barra .prog{flex:1;min-width:200px;font-size:15px;color:var(--suave)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:#1b2430;color:#fff;padding:10px 16px;border-radius:8px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.v{opacity:1}
+#salida{position:absolute;left:-9999px;top:0;width:10px;height:10px}
+@media(max-width:820px){.item{grid-template-columns:1fr}}
+@media print{.barra,.fila,.toast{display:none}.tarj{box-shadow:none;border:1px solid #ccc;break-inside:avoid}}
+</style></head>
+<body>
+<header><div class="in">
+<h1>Revisión de la guía paso a paso del entrevistador</h1>
+<p>Instrumento digital Entornos de Vida. Para revisión y aprobación de la investigadora principal, Dra. Iranela Miranda.</p>
+</div></header>
+<main>
+<div class="tarj">
+<h2>Cómo revisar</h2>
+<ol class="inst">
+<li>En cada paso, escoja una decisión: <b>Aprobar</b>, <b>Aprobar con ajustes</b>, <b>Rehacer</b> o <b>Quitar de la guía</b>.</li>
+<li>Para corregir la redacción, toque <b>Editar el texto</b> y escriba directamente sobre el paso. Para pedir otra captura o un cambio en la aplicación, use el campo de notas.</li>
+<li>Lo que marque se guarda solo en este navegador: puede cerrar y volver después en el mismo equipo.</li>
+<li>Al terminar, toque <b>Copiar la revisión</b> y péguela en WhatsApp o en un correo al Dr. Nazas, o use <b>Enviar por WhatsApp</b>.</li>
+</ol>
+<label class="campo" for="revisor">Nombre de quien revisa</label>
+<input type="text" id="revisor" placeholder="Dra. Iranela Miranda">
+<div class="resumen" id="resumen"></div>
+<div class="fila"><a class="btn" href="../guia.html" target="_blank" rel="noopener">Ver la guía publicada</a><a class="btn" href="../" target="_blank" rel="noopener">Abrir el instrumento</a></div>
+</div>
+<div id="lista"></div>
+<div class="tarj">
+<h2>Observaciones generales y decisión final</h2>
+<label class="campo" for="general">Observaciones sobre la guía en conjunto (lo que falte, el orden, el tono, la capacitación)</label>
+<textarea id="general" rows="4"></textarea>
+<div class="dec" id="decfinal"><div class="t">Decisión sobre la guía</div>
+<label class="op"><input type="radio" name="final" value="oficial"> Apruebo la guía como documento oficial del estudio, con los ajustes indicados</label>
+<label class="op"><input type="radio" name="final" value="nueva"> Que se corrija y me la envíen de nuevo para revisión</label>
+<label class="op"><input type="radio" name="final" value="equipo"> Que se discuta antes con el equipo de investigación</label>
+</div>
+</div>
+</main>
+<div class="barra"><div class="in">
+<div class="prog" id="prog"></div>
+<button class="btn pri" id="copiar">Copiar la revisión</button>
+<button class="btn oro" id="wa">Enviar por WhatsApp</button>
+<button class="btn" id="borrar">Empezar de nuevo</button>
+</div></div>
+<textarea id="salida" aria-hidden="true" tabindex="-1"></textarea>
+<div class="toast" id="toast"></div>
+<script>
+const ITEMS = [{"id": "p0", "n": "0", "t": "Aviso inicial de la guía", "h": "\u003cp>Esta guía sigue el protocolo V3.0 con la Adenda N.° 1, aprobada por el Comité de Bioética de la Investigación del Hospital Nacional el 18 de noviembre de 2026 (sección 6.7). El instrumento se aplica en las \u003cb>tabletas del estudio\u003c/b>, nunca en equipos personales. Las pantallas usan un participante y un encuestador ficticios: practique solo con datos de prueba. La entrevista sigue el mismo orden que en papel: consentimiento, Parte I, las 14 dimensiones, diagrama y prioridades.\u003c/p>", "img": ""}, {"id": "p1", "n": "1", "t": "Preparar el equipo", "h": "\u003col>\n\u003cli>Use la \u003cb>tableta del estudio\u003c/b> que le asignaron. Debe tener \u003cb>código de bloqueo\u003c/b> y las \u003cb>copias de seguridad en la nube desactivadas\u003c/b>.\u003c/li>\n\u003cli>Abra el instrumento una vez con internet y agréguelo a la pantalla de inicio: desde entonces funciona sin conexión.\u003c/li>\n\u003cli>Escriba su \u003cb>nombre de encuestador\u003c/b>.\u003c/li>\n\u003cli>Elija una \u003cb>clave de acceso\u003c/b> de al menos 6 caracteres y repítala.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Preparar equipo\u003c/b>.\u003c/li>\n\u003cli>Escriba su clave en un papel, guárdelo en un \u003cb>sobre cerrado y firmado\u003c/b> y entréguelo al investigador principal de su provincia.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Lo capturado queda cifrado con su clave. El sobre solo se abre si usted la olvida: sin la clave, lo capturado no se puede recuperar.\u003c/div>", "img": "../guia/01_preparar.jpg", "alt": "Pantalla Preparar este equipo"}, {"id": "p2", "n": "2", "t": "La pantalla de inicio", "h": "\u003col>\n\u003cli>Arriba ve su nombre, cuántos registros tiene el equipo y la versión del instrumento.\u003c/li>\n\u003cli>Los contadores muestran enrolados, activos, completados y retirados.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Nueva entrevista\u003c/b> para empezar.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">\u003cb class=\"bt\">Resumen para el Comité\u003c/b> arma el reporte de seguimiento. \u003cb class=\"bt\">Exportar\u003c/b> envía lo capturado (paso 13). En \u003cb class=\"bt\">Ajustes\u003c/b> se cargan entrevistas de ejemplo para practicar.\u003c/div>", "img": "../guia/02_inicio.jpg", "alt": "Pantalla Entrevistas en este equipo"}, {"id": "p3", "n": "3", "t": "Identificar la entrevista", "h": "\u003col>\n\u003cli>\u003cb>Fase:\u003c/b> Recolección de datos (RD) o Prueba de campo (PC).\u003c/li>\n\u003cli>\u003cb>Provincia\u003c/b> y \u003cb>comunidad\u003c/b>. En recolección de datos, la lista trae las tres comunidades de cada provincia según la Tabla 3 del protocolo: 01, estrato bajo; 02, medio; 03, alto. En prueba de campo, la comunidad se escribe.\u003c/li>\n\u003cli>\u003cb>N.° de participante\u003c/b>, consecutivo en esa comunidad. La fecha sale sola.\u003c/li>\n\u003cli>Revise el \u003cb>código de participante\u003c/b> que se arma solo, por ejemplo CIIGC-RD-CHI-01-01.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Continuar al consentimiento\u003c/b>.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">La entrevista se identifica solo con el código por provincia del estudio. No se anotan nombre ni cédula en la encuesta.\u003c/div>", "img": "../guia/03_identificacion.jpg", "alt": "Pantalla Nueva entrevista"}, {"id": "p4", "n": "4", "t": "Confirmar la elegibilidad", "h": "\u003col>\n\u003cli>Antes de leer, pregunte y toque \u003cb class=\"bt\">Tiene 18 años o más\u003c/b>.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Reside en la comunidad hace al menos 6 meses\u003c/b>.\u003c/li>\n\u003cli>Lea el consentimiento con el participante, o entréguele el equipo para que lo lea. Es el texto aprobado, palabra por palabra.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Si no cumple uno de los dos criterios, no continúe con la entrevista.\u003c/div>", "img": "../guia/04_elegibilidad.jpg", "alt": "Elegibilidad y texto del consentimiento"}, {"id": "p5", "n": "5", "t": "Grabación, iniciales y firma", "h": "\u003col>\n\u003cli>El participante decide sobre la grabación: \u003cb class=\"bt\">Sí acepto\u003c/b> o \u003cb class=\"bt\">No acepto\u003c/b>. Es opcional: quien no acepta participa igual.\u003c/li>\n\u003cli>Escriba sus \u003cb>iniciales\u003c/b>.\u003c/li>\n\u003cli>El participante firma con el dedo en \u003cb>Firme aquí\u003c/b>. Si sale mal, \u003cb class=\"bt\">Borrar\u003c/b> y otra vez.\u003c/li>\n\u003cli>Escriba el \u003cb>nombre del participante\u003c/b>.\u003c/li>\n\u003cli>Si no sabe leer, marque que el documento se le leyó junto a un testigo.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">El nombre y las firmas se guardan cifrados y aparte de las respuestas. Solo salen en el paquete de consentimientos.\u003c/div>", "img": "../guia/05_grabacion_firma.jpg", "alt": "Decisión de grabación y firma del participante"}, {"id": "p6", "n": "6", "t": "Declaración y decisión", "h": "\u003col>\n\u003cli>Toque las \u003cb>cinco casillas\u003c/b> de la declaración de quien obtiene el consentimiento.\u003c/li>\n\u003cli>Firme usted y escriba su nombre legible.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Se entregó al participante una copia impresa de este formulario\u003c/b>.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Acepta y firma: registrar el consentimiento\u003c/b>. Si no acepta, \u003cb class=\"bt\">No acepta participar\u003c/b>.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Mientras falte algo, la aplicación dice exactamente qué falta para firmar.\u003c/div>", "img": "../guia/06_declaracion.jpg", "alt": "Declaración de quien obtiene el consentimiento"}, {"id": "p7", "n": "7", "t": "Consentimiento registrado", "h": "\u003col>\n\u003cli>La fecha y la hora quedan registradas solas.\u003c/li>\n\u003cli>Si autorizó grabar, la aplicación avisa que el micrófono está listo.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Iniciar la encuesta\u003c/b>.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Desde aquí también puede \u003cb class=\"bt\">Ver el documento firmado\u003c/b>, descargarlo en PDF o dejar la entrevista para después: el participante queda enrolado. \u003cb class=\"bt\">Anular: se firmó por error\u003c/b> es solo para errores.\u003c/div>", "img": "../guia/07_consentimiento_registrado.jpg", "alt": "Consentimiento firmado con fecha y hora"}, {"id": "p8", "n": "8", "t": "Parte I", "h": "\u003col>\n\u003cli>Lea cada pregunta y toque la respuesta, como se marca en papel.\u003c/li>\n\u003cli>Si el participante no quiere responder, toque \u003cb>Código del encuestador: no responde\u003c/b>. Ese código no se le lee al participante: sirve para distinguir su negativa de un olvido del encuestador.\u003c/li>\n\u003cli>Avance con \u003cb class=\"bt\">Siguiente\u003c/b>. Con \u003cb class=\"bt\">Paso … de 24\u003c/b> salta a cualquier sección.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Si autorizó grabar, arriba se ve el indicador rojo \u003cb>Grabando\u003c/b>, con \u003cb class=\"bt\">Pausar\u003c/b> por si el participante lo pide.\u003c/div>", "img": "../guia/08_parte1.jpg", "alt": "Parte I, aspectos sociodemográficos"}, {"id": "p9", "n": "9", "t": "Las 14 dimensiones", "h": "\u003col>\n\u003cli>Lea la explicación de la dimensión y las preguntas para reflexionar.\u003c/li>\n\u003cli>El participante califica del \u003cb>1\u003c/b> (no está nada bien) al \u003cb>10\u003c/b> (está muy bien).\u003c/li>\n\u003cli>Escriba las razones de su valoración en el espacio de abajo.\u003c/li>\n\u003cli>\u003cb class=\"bt\">Siguiente\u003c/b> para la próxima dimensión.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Si se grabó, el audio rescata las razones completas, que en papel se resumen.\u003c/div>", "img": "../guia/09_dimension.jpg", "alt": "Dimensión Transporte público calificada con 3"}, {"id": "p10", "n": "10", "t": "El diagrama", "h": "\u003col>\n\u003cli>Al terminar las 14 dimensiones, muestre el diagrama al participante: ve en el momento cómo calificó su comunidad.\u003c/li>\n\u003cli>Siga con \u003cb class=\"bt\">Siguiente\u003c/b> a los problemas y acciones prioritarias, y anote los tres de cada uno.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Si queda alguna dimensión sin puntaje, el diagrama lo avisa debajo.\u003c/div>", "img": "../guia/10_diagrama.jpg", "alt": "Diagrama de las 14 dimensiones"}, {"id": "p11", "n": "11", "t": "Cierre de la entrevista", "h": "\u003col>\n\u003cli>La aplicación lista lo que quedó en blanco. Con \u003cb>Ir\u003c/b> vuelve a cada pregunta.\u003c/li>\n\u003cli>Toque \u003cb class=\"bt\">Finalizar entrevista\u003c/b>. Si hay preguntas en blanco, confirme con \u003cb class=\"bt\">Finalizar\u003c/b>.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">La aplicación no obliga a contestar, pero antes de cerrar revise cada pregunta en blanco: márquela con la respuesta o con \u003cb>no responde\u003c/b>. Según el protocolo, una encuesta en la que no se respondan todas las preguntas \u003cb>no se contabiliza\u003c/b>: queda como no completada, se cuenta en el reporte trimestral y no entra al análisis.\u003c/div>", "img": "../guia/11_cierre.jpg", "alt": "Cierre con preguntas en blanco"}, {"id": "p12", "n": "12", "t": "Entrevista completada", "h": "\u003col>\n\u003cli>\u003cb class=\"bt\">Encuesta (PDF)\u003c/b> y \u003cb class=\"bt\">Consentimiento firmado (PDF)\u003c/b> salen con el formato del papel aprobado, por si hace falta imprimir.\u003c/li>\n\u003cli>En \u003cb>Grabaciones\u003c/b> ve cuántos audios hay. Si el participante lo pide, \u003cb class=\"bt\">Borrar todas, a pedido del participante\u003c/b>.\u003c/li>\n\u003cli>En \u003cb>Registro del encuestador\u003c/b>, marque si hubo una queja y anote observaciones.\u003c/li>\n\u003cli>\u003cb class=\"bt\">Volver al inicio\u003c/b>.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Si hay que corregir algo: \u003cb class=\"bt\">Reabrir para corregir\u003c/b>. Si el participante se retira: \u003cb class=\"bt\">Retirar participante\u003c/b>.\u003c/div>", "img": "../guia/12_completada.jpg", "alt": "Entrevista completada con descargas en PDF"}, {"id": "p13", "n": "13", "t": "Enviar lo capturado", "h": "\u003col>\n\u003cli>Al cierre de cada jornada de campo, en el inicio toque \u003cb class=\"bt\">Exportar\u003c/b>.\u003c/li>\n\u003cli>\u003cb>Vía oficial, el paquete cifrado:\u003c/b> \u003cb class=\"bt\">Exportar paquete cifrado\u003c/b> (archivo .edv), con las respuestas, los diagramas y los audios.\u003c/li>\n\u003cli>\u003cb>Aparte, los consentimientos:\u003c/b> \u003cb class=\"bt\">Exportar consentimientos cifrados\u003c/b> (archivo .edvc), con cada consentimiento firmado y el libro de control de codificación. Va solo a la custodia de la investigadora principal.\u003c/li>\n\u003cli>\u003cb>Solo como respaldo:\u003c/b> si ese día no puede entregar el paquete, \u003cb class=\"bt\">Generar el código de lo no enviado\u003c/b> y envíelo por WhatsApp o correo. Lleva las respuestas, sin audios ni consentimientos.\u003c/li>\n\u003cli>Cuando la investigadora principal confirme que recibió y abrió el envío, se borra de la tableta, y la entrega y el borrado se anotan en la bitácora con la fecha, el número de registros y el responsable.\u003c/li>\n\u003c/ol>\n\u003cdiv class=\"nota\">Todo sale cifrado con la llave pública del estudio: ni la tableta puede leer lo que envía, y solo el CIIGC lo abre, sin internet, en su computadora. La tableta no permite borrar una entrevista hasta que se hayan exportado los dos archivos.\u003c/div>", "img": "../guia/13_exportar.jpg", "alt": "Pantalla Enviar lo capturado"}, {"id": "pie", "n": "14", "t": "Pie de la guía (autoría y versión)", "h": "\u003cp>Dr. Manuel S. Nazas R., Médico Epidemiólogo Institucional, coinvestigador por Chiriquí. Guía del 3 de diciembre de 2026, según el protocolo V3.0 y la Adenda N.° 1.\u003c/p>", "img": ""}];
+const CLAVE = "revision_guia_entrevistador_v1";
+const OPS = [["ok","Aprobar"],["aj","Aprobar con ajustes"],["no","Rehacer"],["pos","Quitar de la guía"]];
+const ETQ = Object.fromEntries(OPS);
+let E = {}; try { E = JSON.parse(localStorage.getItem(CLAVE) || "{}") } catch (e) { E = {} }
+E.it = E.it || {};
+const $ = id => document.getElementById(id);
+function guardar(){ try { localStorage.setItem(CLAVE, JSON.stringify(E)) } catch (e) {} resumen() }
+function toast(t){ const x=$("toast"); x.textContent=t; x.classList.add("v"); clearTimeout(toast.h); toast.h=setTimeout(()=>x.classList.remove("v"),2600) }
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]) }
+
+function pintar(){
+  $("lista").innerHTML = ITEMS.map(it => {
+    const s = E.it[it.id] || {};
+    const radios = OPS.map(([v,t]) => `<label class="op"><input type="radio" name="d_${it.id}" value="${v}" ${s.d===v?"checked":""}> ${t}</label>`).join("");
+    return `<div class="tarj item ${it.img?"":"sinimg"} ${s.d?"e-"+s.d:""}" id="c_${it.id}">
+      <div>
+        <h2>${it.id==="p0"||it.id==="pie" ? "" : `<span>${it.n}</span>`}${esc(it.t)}<span class="editado" id="ed_${it.id}" ${s.txt?"":"hidden"}>texto editado</span></h2>
+        <div class="texto" id="tx_${it.id}"></div>
+        <div class="fila">
+          <button class="btn" data-ed="${it.id}">Editar el texto</button>
+          <button class="btn" data-rest="${it.id}" ${s.txt?"":"hidden"}>Volver al texto original</button>
+        </div>
+        <div class="dec"><div class="t">Decisión sobre este paso</div>${radios}</div>
+        <label class="campo" for="n_${it.id}">Notas e instrucciones para este paso</label>
+        <textarea id="n_${it.id}" data-nota="${it.id}" rows="2" placeholder="Por ejemplo: cambiar la captura, aclarar quién guarda el sobre, agregar un paso...">${esc(s.n||"")}</textarea>
+      </div>
+      ${it.img ? `<div class="img"><img src="${it.img}" alt="${esc(it.alt||"")}" loading="lazy"></div>` : ""}
+    </div>`;
+  }).join("");
+  ITEMS.forEach(it => { $("tx_"+it.id).innerHTML = (E.it[it.id]||{}).txt || it.h });
+}
+
+function est(id){ return E.it[id] || (E.it[id] = {}) }
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.name && t.name.startsWith("d_")) { const id = t.name.slice(2); est(id).d = t.value;
+    const c = $("c_"+id); c.className = c.className.replace(/\be-\w+/g,"").trim() + " e-" + t.value; guardar() }
+  if (t.name === "final") { E.final = t.value; guardar() }
+});
+document.addEventListener("input", e => {
+  const t = e.target;
+  if (t.dataset.nota) { est(t.dataset.nota).n = t.value; guardar() }
+  if (t.id === "revisor") { E.revisor = t.value; guardar() }
+  if (t.id === "general") { E.general = t.value; guardar() }
+  if (t.classList.contains("texto")) { const id = t.id.slice(3); est(id).txt = t.innerHTML;
+    $("ed_"+id).hidden = false; document.querySelector(`[data-rest="${id}"]`).hidden = false;
+    if (!est(id).d) { est(id).d = "aj"; const r = document.querySelector(`input[name="d_${id}"][value="aj"]`); if (r) { r.checked = true; $("c_"+id).classList.add("e-aj") } }
+    guardar() }
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.ed) { const x = $("tx_"+b.dataset.ed); const on = x.contentEditable !== "true";
+    x.contentEditable = on ? "true" : "false"; b.textContent = on ? "Terminar de editar" : "Editar el texto"; if (on) x.focus() }
+  if (b.dataset.rest) { const id = b.dataset.rest; const it = ITEMS.find(i => i.id===id);
+    if (!confirm("¿Volver al texto original de este paso? Se pierde lo que escribió en él.")) return;
+    delete est(id).txt; $("tx_"+id).innerHTML = it.h; $("ed_"+id).hidden = true; b.hidden = true; guardar() }
+});
+
+// Texto plano de un bloque HTML: viñetas para las listas, sin etiquetas
+function plano(h){
+  const d = document.createElement("div"); d.innerHTML = h;
+  d.querySelectorAll("li").forEach((li,i) => li.insertAdjacentText("afterbegin", "\n" + (i+1) + ". "));
+  d.querySelectorAll("div,p,br").forEach(x => x.insertAdjacentText("beforebegin", "\n"));
+  return d.textContent.replace(/[ \t]+/g," ").replace(/\n\s*\n+/g,"\n").trim();
+}
+function texto(){
+  const L = ["REVISION GUIA ENTREVISTADOR ENTORNOS DE VIDA",
+    "Revisó: " + (E.revisor || "(sin nombre)"),
+    "Fecha: " + new Date().toLocaleString("es-PA"), ""];
+  let n = 0;
+  ITEMS.forEach(it => {
+    const s = E.it[it.id] || {}; if (!s.d && !s.n && !s.txt) return; n++;
+    L.push(`${it.id==="p0"?"Aviso inicial":it.id==="pie"?"Pie de la guía":"Paso "+it.n+". "+it.t}: ${s.d ? ETQ[s.d].toUpperCase() : "SIN DECISION"}`);
+    if (s.n && s.n.trim()) L.push("Nota: " + s.n.trim().replace(/\s*\n\s*/g," / "));
+    if (s.txt) { L.push("Texto ajustado:"); L.push(plano(s.txt)) }
+    L.push("");
+  });
+  const pend = ITEMS.filter(it => !(E.it[it.id]||{}).d).map(it => it.id==="p0"?"aviso":it.id==="pie"?"pie":it.n);
+  if (pend.length) L.push("Sin decisión: " + pend.join(", "));
+  if (E.general && E.general.trim()) L.push("", "Observaciones generales: " + E.general.trim());
+  const F = {oficial:"Aprobada como documento oficial, con los ajustes indicados", nueva:"Corregir y enviar de nuevo para revisión", equipo:"Discutir antes con el equipo de investigación"};
+  L.push("", "DECISION FINAL: " + (E.final ? F[E.final] : "pendiente"));
+  if (!n && !E.general && !E.final) return "";
+  return L.join("\n");
+}
+function copiar(t){
+  const a = $("salida"); a.value = t; a.focus(); a.select(); a.setSelectionRange(0, t.length);
+  let ok = false; try { ok = document.execCommand("copy") } catch (e) {}
+  if (ok) return Promise.resolve(true);
+  return navigator.clipboard ? navigator.clipboard.writeText(t).then(()=>true, ()=>false) : Promise.resolve(false);
+}
+$("copiar").onclick = () => { const t = texto(); if (!t) { toast("Todavía no ha marcado nada."); return }
+  copiar(t).then(ok => toast(ok ? "Revisión copiada: péguela en WhatsApp o en un correo." : "No se pudo copiar: use Enviar por WhatsApp.")) };
+$("wa").onclick = () => { const t = texto(); if (!t) { toast("Todavía no ha marcado nada."); return }
+  window.open("https://wa.me/?text=" + encodeURIComponent(t), "_blank", "noopener") };
+$("borrar").onclick = () => { if (!confirm("¿Borrar todas las decisiones, notas y ediciones de este navegador?")) return;
+  E = {it:{}}; guardar(); pintar(); $("revisor").value=""; $("general").value=""; document.querySelectorAll('input[name=final]').forEach(r=>r.checked=false) };
+
+function resumen(){
+  const c = {ok:0,aj:0,no:0,pos:0}; let pe = 0;
+  ITEMS.forEach(it => { const d = (E.it[it.id]||{}).d; if (d) c[d]++; else pe++ });
+  $("resumen").innerHTML = `<span class="chip ok">Aprobados: ${c.ok}</span><span class="chip aj">Con ajustes: ${c.aj}</span><span class="chip no">Rehacer: ${c.no}</span><span class="chip pe">Quitar: ${c.pos}</span><span class="chip">Sin decisión: ${pe}</span>`;
+  $("prog").textContent = `${ITEMS.length - pe} de ${ITEMS.length} partes con decisión` + (E.final ? ". Decisión final marcada." : ".");
+}
+pintar();
+$("revisor").value = E.revisor || ""; $("general").value = E.general || "";
+if (E.final) { const r = document.querySelector(`input[name=final][value="${E.final}"]`); if (r) r.checked = true }
+resumen();
+</script>
+</body></html>
