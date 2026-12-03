@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía paso a paso del entrevistador · Entornos de Vida</title>
+<style>
+:root{--az:#0f3a5f;--az2:#1d5d91;--oro:#c9a227;--fondo:#f4f6f9;--tinta:#1b2430;--suave:#5b6675}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+header{background:var(--az);color:#fff;padding:26px 20px 22px}
+header .in,main,footer .in{max-width:1080px;margin:0 auto}
+header h1{margin:0 0 6px;font-size:28px;line-height:1.25}
+header p{margin:0;color:#d6e2ee}
+.enlaces{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.enlaces a{background:var(--oro);color:#132235;font-weight:700;text-decoration:none;padding:9px 14px;border-radius:8px}
+.enlaces a.sec{background:transparent;color:#fff;border:1px solid #9fb6cc}
+main{padding:22px 20px 40px}
+nav.indice{background:#fff;border-radius:12px;padding:14px 18px;margin-bottom:22px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+nav.indice ol{margin:6px 0 0;padding-left:22px;columns:2;column-gap:30px}
+nav.indice a{color:var(--az2);text-decoration:none}
+.aviso{background:#fff7e0;border-left:5px solid var(--oro);padding:12px 16px;border-radius:8px;margin:0 0 22px}
+.paso{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start;background:#fff;border-radius:12px;padding:20px;margin:0 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.08);scroll-margin-top:12px}
+.paso h2{margin:0 0 8px;font-size:21px;color:var(--az)}
+.paso h2 span{display:inline-block;background:var(--az);color:#fff;border-radius:50%;width:34px;height:34px;line-height:34px;text-align:center;margin-right:10px;font-size:17px}
+.paso ol{margin:6px 0 0;padding-left:20px}.paso li{margin:4px 0}
+.paso .nota{color:var(--suave);font-size:15px;margin-top:10px;border-top:1px solid #e3e7ed;padding-top:8px}
+.paso img{width:100%;border:1px solid #d5dbe3;border-radius:8px;display:block}
+b.bt{background:#e8eef5;border:1px solid #c9d5e2;border-radius:5px;padding:0 6px;font-weight:600;white-space:nowrap}
+footer{background:#e9edf2;color:var(--suave);font-size:14px;padding:18px 20px}
+@media(max-width:760px){.paso{grid-template-columns:1fr}nav.indice ol{columns:1}}
+@media print{header{background:#fff;color:#000}.enlaces{display:none}.paso{break-inside:avoid;box-shadow:none;border:1px solid #ccc}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Guía paso a paso del entrevistador</h1>
+<p>Instrumento digital Entornos de Vida. Estudio de determinantes de salud con enfoque territorial, CSS, CIIGC.</p>
+<div class="enlaces">
+<a href="./">Abrir el instrumento del entrevistador</a>
+<a class="sec" href="consola.html">Abrir la consola del CIIGC</a>
+</div>
+</div></header>
+<main>
+<div class="aviso">Las pantallas de esta guía usan un participante y un encuestador ficticios. Practique solo con datos de prueba. En campo, la entrevista sigue el mismo orden que en papel: consentimiento, Parte I, las 14 dimensiones, diagrama y prioridades.</div>
+<nav class="indice"><b>Contenido</b>
+<ol>
+<li><a href="#p1">Preparar el equipo</a></li>
+<li><a href="#p2">La pantalla de inicio</a></li>
+<li><a href="#p3">Identificar la entrevista</a></li>
+<li><a href="#p4">Confirmar la elegibilidad</a></li>
+<li><a href="#p5">Grabación, iniciales y firma</a></li>
+<li><a href="#p6">Declaración y decisión</a></li>
+<li><a href="#p7">Consentimiento registrado</a></li>
+<li><a href="#p8">Parte I</a></li>
+<li><a href="#p9">Las 14 dimensiones</a></li>
+<li><a href="#p10">El diagrama</a></li>
+<li><a href="#p11">Cierre de la entrevista</a></li>
+<li><a href="#p12">Entrevista completada</a></li>
+<li><a href="#p13">Enviar lo capturado</a></li>
+</ol></nav>
+
+<section class="paso" id="p1"><div>
+<h2><span>1</span>Preparar el equipo</h2>
+<ol>
+<li>Abra el instrumento una vez con internet. En el iPad o la tableta, agréguelo a la pantalla de inicio: desde entonces funciona sin conexión.</li>
+<li>Escriba su <b>nombre de encuestador</b>.</li>
+<li>Elija una <b>clave de acceso</b> de al menos 6 caracteres y repítala.</li>
+<li>Toque <b class="bt">Preparar equipo</b>.</li>
+</ol>
+<div class="nota">Lo capturado queda cifrado con su clave. Si la olvida, no se puede recuperar: anótela donde guarda el equipo de campo.</div>
+</div><img src="guia/01_preparar.jpg" alt="Pantalla Preparar este equipo" loading="lazy"></section>
+
+<section class="paso" id="p2"><div>
+<h2><span>2</span>La pantalla de inicio</h2>
+<ol>
+<li>Arriba ve su nombre, cuántos registros tiene el equipo y la versión del instrumento.</li>
+<li>Los contadores muestran enrolados, activos, completados y retirados.</li>
+<li>Toque <b class="bt">Nueva entrevista</b> para empezar.</li>
+</ol>
+<div class="nota"><b class="bt">Resumen para el Comité</b> arma el reporte de seguimiento. <b class="bt">Exportar</b> envía lo capturado (paso 13). En <b class="bt">Ajustes</b> se cargan entrevistas de ejemplo para practicar.</div>
+</div><img src="guia/02_inicio.jpg" alt="Pantalla Entrevistas en este equipo" loading="lazy"></section>
+
+<section class="paso" id="p3"><div>
+<h2><span>3</span>Identificar la entrevista</h2>
+<ol>
+<li><b>Fase:</b> Recolección de datos (RD) o Prueba de campo (PC).</li>
+<li><b>Provincia</b> y <b>comunidad</b> asignadas.</li>
+<li><b>N.° de participante</b>, consecutivo en esa comunidad. La fecha sale sola.</li>
+<li>Revise el <b>código de participante</b> que se arma solo, por ejemplo CIIGC-RD-CHI-01-01.</li>
+<li>Toque <b class="bt">Continuar al consentimiento</b>.</li>
+</ol>
+<div class="nota">La entrevista se identifica solo con el código por provincia del estudio. No se anotan nombre ni cédula en la encuesta.</div>
+</div><img src="guia/03_identificacion.jpg" alt="Pantalla Nueva entrevista" loading="lazy"></section>
+
+<section class="paso" id="p4"><div>
+<h2><span>4</span>Confirmar la elegibilidad</h2>
+<ol>
+<li>Antes de leer, pregunte y toque <b class="bt">Tiene 18 años o más</b>.</li>
+<li>Toque <b class="bt">Reside en la comunidad hace al menos 6 meses</b>.</li>
+<li>Lea el consentimiento con el participante, o entréguele el equipo para que lo lea. Es el texto aprobado, palabra por palabra.</li>
+</ol>
+<div class="nota">Si no cumple uno de los dos criterios, no continúe con la entrevista.</div>
+</div><img src="guia/04_elegibilidad.jpg" alt="Elegibilidad y texto del consentimiento" loading="lazy"></section>
+
+<section class="paso" id="p5"><div>
+<h2><span>5</span>Grabación, iniciales y firma</h2>
+<ol>
+<li>El participante decide sobre la grabación: <b class="bt">Sí acepto</b> o <b class="bt">No acepto</b>. Es opcional: quien no acepta participa igual.</li>
+<li>Escriba sus <b>iniciales</b>.</li>
+<li>El participante firma con el dedo en <b>Firme aquí</b>. Si sale mal, <b class="bt">Borrar</b> y otra vez.</li>
+<li>Escriba el <b>nombre del participante</b>.</li>
+<li>Si no sabe leer, marque que el documento se le leyó junto a un testigo.</li>
+</ol>
+<div class="nota">El nombre y las firmas se guardan cifrados y aparte de las respuestas. Solo salen en el paquete de consentimientos.</div>
+</div><img src="guia/05_grabacion_firma.jpg" alt="Decisión de grabación y firma del participante" loading="lazy"></section>
+
+<section class="paso" id="p6"><div>
+<h2><span>6</span>Declaración y decisión</h2>
+<ol>
+<li>Toque las <b>cinco casillas</b> de la declaración de quien obtiene el consentimiento.</li>
+<li>Firme usted y escriba su nombre legible.</li>
+<li>Toque <b class="bt">Se entregó al participante una copia impresa de este formulario</b>.</li>
+<li>Toque <b class="bt">Acepta y firma: registrar el consentimiento</b>. Si no acepta, <b class="bt">No acepta participar</b>.</li>
+</ol>
+<div class="nota">Mientras falte algo, la aplicación dice exactamente qué falta para firmar.</div>
+</div><img src="guia/06_declaracion.jpg" alt="Declaración de quien obtiene el consentimiento" loading="lazy"></section>
+
+<section class="paso" id="p7"><div>
+<h2><span>7</span>Consentimiento registrado</h2>
+<ol>
+<li>La fecha y la hora quedan registradas solas.</li>
+<li>Si autorizó grabar, la aplicación avisa que el micrófono está listo.</li>
+<li>Toque <b class="bt">Iniciar la encuesta</b>.</li>
+</ol>
+<div class="nota">Desde aquí también puede <b class="bt">Ver el documento firmado</b>, descargarlo en PDF o dejar la entrevista para después: el participante queda enrolado. <b class="bt">Anular: se firmó por error</b> es solo para errores.</div>
+</div><img src="guia/07_consentimiento_registrado.jpg" alt="Consentimiento firmado con fecha y hora" loading="lazy"></section>
+
+<section class="paso" id="p8"><div>
+<h2><span>8</span>Parte I</h2>
+<ol>
+<li>Lea cada pregunta y toque la respuesta, como se marca en papel.</li>
+<li>Si el participante no quiere responder, toque <b>Código del encuestador: no responde</b>.</li>
+<li>Avance con <b class="bt">Siguiente</b>. Con <b class="bt">Paso … de 24</b> salta a cualquier sección.</li>
+</ol>
+<div class="nota">Si autorizó grabar, arriba se ve el indicador rojo <b>Grabando</b>, con <b class="bt">Pausar</b> por si el participante lo pide.</div>
+</div><img src="guia/08_parte1.jpg" alt="Parte I, aspectos sociodemográficos" loading="lazy"></section>
+
+<section class="paso" id="p9"><div>
+<h2><span>9</span>Las 14 dimensiones</h2>
+<ol>
+<li>Lea la explicación de la dimensión y las preguntas para reflexionar.</li>
+<li>El participante califica del <b>1</b> (no está nada bien) al <b>10</b> (está muy bien).</li>
+<li>Escriba las razones de su valoración en el espacio de abajo.</li>
+<li><b class="bt">Siguiente</b> para la próxima dimensión.</li>
+</ol>
+<div class="nota">Si se grabó, el audio rescata las razones completas, que en papel se resumen.</div>
+</div><img src="guia/09_dimension.jpg" alt="Dimensión Transporte público calificada con 3" loading="lazy"></section>
+
+<section class="paso" id="p10"><div>
+<h2><span>10</span>El diagrama</h2>
+<ol>
+<li>Al terminar las 14 dimensiones, muestre el diagrama al participante: ve en el momento cómo calificó su comunidad.</li>
+<li>Siga con <b class="bt">Siguiente</b> a los problemas y acciones prioritarias, y anote los tres de cada uno.</li>
+</ol>
+<div class="nota">Si queda alguna dimensión sin puntaje, el diagrama lo avisa debajo.</div>
+</div><img src="guia/10_diagrama.jpg" alt="Diagrama de las 14 dimensiones" loading="lazy"></section>
+
+<section class="paso" id="p11"><div>
+<h2><span>11</span>Cierre de la entrevista</h2>
+<ol>
+<li>La aplicación lista lo que quedó en blanco. Con <b>Ir</b> vuelve a cada pregunta.</li>
+<li>Toque <b class="bt">Finalizar entrevista</b>. Si hay preguntas en blanco, confirme con <b class="bt">Finalizar</b>.</li>
+</ol>
+<div class="nota">Ninguna pregunta es obligatoria: lo que no se responde queda en blanco, como en papel.</div>
+</div><img src="guia/11_cierre.jpg" alt="Cierre con preguntas en blanco" loading="lazy"></section>
+
+<section class="paso" id="p12"><div>
+<h2><span>12</span>Entrevista completada</h2>
+<ol>
+<li><b class="bt">Encuesta (PDF)</b> y <b class="bt">Consentimiento firmado (PDF)</b> salen con el formato del papel aprobado, por si hace falta imprimir.</li>
+<li>En <b>Grabaciones</b> ve cuántos audios hay. Si el participante lo pide, <b class="bt">Borrar todas, a pedido del participante</b>.</li>
+<li>En <b>Registro del encuestador</b>, marque si hubo una queja y anote observaciones.</li>
+<li><b class="bt">Volver al inicio</b>.</li>
+</ol>
+<div class="nota">Si hay que corregir algo: <b class="bt">Reabrir para corregir</b>. Si el participante se retira: <b class="bt">Retirar participante</b>.</div>
+</div><img src="guia/12_completada.jpg" alt="Entrevista completada con descargas en PDF" loading="lazy"></section>
+
+<section class="paso" id="p13"><div>
+<h2><span>13</span>Enviar lo capturado</h2>
+<ol>
+<li>Al final de la jornada, en el inicio toque <b class="bt">Exportar</b>.</li>
+<li><b>1. Código de texto:</b> <b class="bt">Generar el código de lo no enviado</b> y compártalo por WhatsApp o correo. Lleva las respuestas, no los audios.</li>
+<li><b>2. Paquete con los audios:</b> <b class="bt">Exportar paquete cifrado</b> (archivo .edv), por cable, AirDrop o correo institucional.</li>
+<li><b>3. Consentimientos firmados:</b> <b class="bt">Exportar consentimientos cifrados</b> (archivo .edvc). Va aparte, solo a la custodia de la investigadora principal.</li>
+</ol>
+<div class="nota">Todo sale cifrado con la llave pública del estudio. Ni la tableta puede leer lo que envía: solo el CIIGC lo abre, en su consola.</div>
+</div><img src="guia/13_exportar.jpg" alt="Pantalla Enviar lo capturado" loading="lazy"></section>
+</main>
+<footer><div class="in">Dr. Manuel S. Nazas R., Médico Epidemiólogo Institucional, coinvestigador por Chiriquí. Guía del 3 de diciembre de 2026.</div></footer>
+</body>
+</html>
